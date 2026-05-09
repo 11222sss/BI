@@ -1,0 +1,3 @@
+# 默认 dev 无本地 Milvus 时可正常启动；需要向量库时改为 true 并启动 Milvus（如 Docker standalone）
+milvus:
+  enabled: false
